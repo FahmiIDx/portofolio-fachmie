@@ -1,0 +1,26 @@
+/* Custom Styles & Animation Core — Fachmie Digital Portfolio */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap');
+
+/* Efek Monokrom Halus untuk Gambar Sesuai Tema Canva */
+.img-monochrome {
+    filter: grayscale(100%);
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.img-monochrome:hover {
+    filter: grayscale(0%);
+    transform: scale(1.02);
+}
+
+/* Kebutuhan Transisi Awal untuk Animasi JavaScript Scroll */
+.reveal-element {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+/* Kelas aktif yang akan disuntikkan oleh JavaScript saat di-scroll */
+.reveal-element.active {
+    opacity: 1;
+    transform: translateY(0);
+}

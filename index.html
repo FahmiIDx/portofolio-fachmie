@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fachmie Firmansyah — Digital Portfolio</title>
+    
+    <!-- TAILWIND CSS VIA CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- BOOTSTRAP ICONS VIA CDN (Untuk Ikon Detail & Sosial Media) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- HUBUNGAN KE FILE CSS EKSTERNAL ANDA -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- KONFIGURASI INLINE TAILWIND -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 antialiased font-sans selection:bg-white selection:text-black">
+
+    <!-- NAVIGASI UTAMA -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-900">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-black tracking-widest text-xl uppercase hover:text-zinc-400 transition">FACHMIE.</a>
+            <div class="hidden md:flex items-center space-x-8 text-xs uppercase tracking-widest font-semibold text-zinc-400">
+                <a href="#pengantar" class="hover:text-white transition">Pengantar</a>
+                <a href="#tentang" class="hover:text-white transition">Tentang</a>
+                <a href="#keahlian" class="hover:text-white transition">Keahlian</a>
+                <a href="#proyek" class="hover:text-white transition">Proyek</a>
+                <a href="#kontak" class="hover:text-white transition">Kontak</a>
+            </div>
+            <div class="text-xs uppercase tracking-widest font-bold text-zinc-500 hidden sm:block">XII RPL 3</div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative min-h-screen flex flex-col justify-between pt-28 pb-12 overflow-hidden bg-black select-none">
+        <div class="max-w-7xl w-full mx-auto px-6 flex justify-between items-center text-xs tracking-widest uppercase text-zinc-500 font-bold z-20">
+            <div>JULI / 2026</div>
+            <div>KOTA BANDUNG</div>
+        </div>
+
+        <div class="relative w-full flex items-center justify-center my-auto py-8">
+            <!-- WARNA DIUBAH JADI ABU-ABU TEGAS (text-zinc-800) -->
+            <h1 class="absolute text-[16vw] font-black tracking-tighter text-zinc-800 uppercase leading-none z-0 text-center select-none">
+                PORTFOLIO
+            </h1>
+            <!-- FOTO TRANSPARAN MENYATU (Bingkai Kotak & Background Dihapus Total) -->
+            <div class="relative z-10 max-w-xs sm:max-w-sm md:max-w-md px-4">
+                <img src="images/profile1.png" alt="Fachmie Firmansyah" class="max-h-[55vh] object-contain img-monochrome mx-auto" onerror="this.src='https://via.placeholder.com/400x520/09090b/ffffff?text=FACHMIE+PROFILE'">
+            </div>
+        </div>
+
+        <div class="max-w-7xl w-full mx-auto px-6 text-center z-20">
+            <p class="text-zinc-400 text-xs tracking-[0.3em] uppercase font-bold">Siswa Rekayasa Perangkat Lunak • Web & Game Developer</p>
+        </div>
+    </header>
+
+    <!-- SECTION 01: PENGANTAR -->
+    <section id="pengantar" class="py-32 border-t border-zinc-900 bg-zinc-950">
+        <div class="max-w-4xl mx-auto px-6 text-center md:text-left reveal-element">
+            <h2 class="text-xs tracking-widest uppercase text-zinc-500 font-bold mb-8 flex items-center justify-center md:justify-start gap-2">
+                <span>01 //</span> PENGANTAR
+            </h2>
+            <p class="text-xl md:text-3xl font-light text-zinc-300 leading-relaxed italic">
+                "Halo! Selamat datang di portofolio saya. Dokumen ini disusun sebagai bentuk perkenalan singkat mengenai latar belakang, keahlian akademis, serta beberapa proyek pengembangan perangkat lunak yang telah saya kerjakan. Saya berharap portofolio ini dapat memberikan gambaran yang jelas mengenai kompetensi, minat, dan dedikasi saya di bidang teknologi."
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION 02 & 03: TENTANG SAYA & PENDIDIKAN -->
+    <section id="tentang" class="py-32 border-t border-zinc-900 bg-zinc-900/20">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16">
+            
+            <!-- Tentang Saya (Kiri) -->
+            <div class="lg:col-span-5 space-y-8 reveal-element">
+                <div>
+                    <h2 class="text-xs tracking-widest uppercase text-zinc-500 font-bold mb-6">02 // TENTANG SAYA</h2>
+                    <p class="text-zinc-400 leading-relaxed text-base">
+                        Saya Fachmie Firmansyah, seorang siswa yang memiliki fokus dan antusiasme tinggi di dalam bidang rekayasa perangkat lunak. Saya sangat senang memecahkan masalah melalui baris kode, merancang arsitektur web yang fungsional, serta mengeksplorasi logika dan interaksi dalam dunia pengembangan web dan game.
+                    </p>
+                </div>
+                
+                <div class="border-t border-zinc-800 pt-6 space-y-4 text-sm">
+                    <div class="flex justify-between border-b border-zinc-900 pb-2"><span class="text-zinc-500">Nama Lengkap:</span> <span class="font-semibold text-zinc-200">Fachmie Firmansyah</span></div>
+                    <div class="flex justify-between border-b border-zinc-900 pb-2"><span class="text-zinc-500">Asal Sekolah:</span> <span class="font-semibold text-zinc-200">SMKN 4 BANDUNG</span></div>
+                    <div class="flex justify-between border-b border-zinc-900 pb-2"><span class="text-zinc-500">Kelas:</span> <span class="font-semibold text-zinc-200">XII RPL 3</span></div>
+                    <div class="flex justify-between pb-2"><span class="text-zinc-500">Fokus Bidang:</span> <span class="font-semibold text-zinc-200 text-right">FrontEnd, Web & Game Development</span></div>
+                </div>
+
+                <img src="images/profile2.jpg" alt="Aktivitas Sekolah" class="w-full h-72 object-cover border border-zinc-800 img-monochrome rounded-sm" onerror="this.src='https://via.placeholder.com/600x400/09090b/ffffff?text=SMKN+4+BANDUNG+ACTIVITY'">
+            </div>
+
+            <!-- Pendidikan Timeline (Kanan) -->
+            <div class="lg:col-span-7 space-y-12 lg:pl-12 lg:border-l border-zinc-900 reveal-element">
+                <div>
+                    <h2 class="text-xs tracking-widest uppercase text-zinc-500 font-bold mb-10">03 // PENDIDIKAN</h2>
+                    <div class="space-y-12">
+                        <div class="relative pl-8 border-l border-zinc-800">
+                            <span class="absolute -left-[4.5px] top-1.5 w-2 h-2 bg-white rounded-full"></span>
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
+                                <h3 class="text-xl font-bold text-white uppercase tracking-wide">SMP TULUS KARTIKA</h3>
+                                <span class="text-xs bg-zinc-900 text-zinc-400 px-3 py-1 font-mono rounded border border-zinc-800">2021 — 2024</span>
+                            </div>
+                            <p class="text-zinc-400 text-sm leading-relaxed text-justify">
+                                Sekolah SMP TULUS KARTIKA berada di Margahayu Raya. Di sini saya mulai aktif dalam bersosialisasi, berorganisasi, serta menemukan hobi olahraga baru khususnya bermain bola basket. Lingkungan sekolah ini memberikan kenangan yang sangat aman dan nyaman bagi perkembangan pertemanan saya.
+                            </p>
+                        </div>
+
+                        <div class="relative pl-8 border-l border-zinc-800">
+                            <span class="absolute -left-[4.5px] top-1.5 w-2 h-2 bg-white rounded-full"></span>
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
+                                <h3 class="text-xl font-bold text-white uppercase tracking-wide">SMKN 4 BANDUNG</h3>
+                                <span class="text-xs bg-zinc-900 text-zinc-400 px-3 py-1 font-mono rounded border border-zinc-800">2024 — 2027</span>
+                            </div>
+                            <p class="text-zinc-400 text-sm leading-relaxed text-justify">
+                                Di SMKN 4 BANDUNG ini saya memilih mendalami program keahlian Rekayasa Perangkat Lunak (RPL). Saya bertekad memaksimalkan potensi diri guna mencapai cita-cita karir profesional sebagai full-stack developer, frontend engineer, serta game developer di masa depan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 04 & 05: KEAHLIAN & PENGALAMAN -->
+    <section id="keahlian" class="py-32 border-t border-zinc-900 bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-16 reveal-element">
+            
+            <div class="space-y-8">
+                <h2 class="text-xs tracking-widest uppercase text-zinc-500 font-bold">04 // KEAHLIAN SAYA</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-zinc-900/40 p-6 border border-zinc-900 rounded-sm">
+                        <i class="bi bi-code-slash text-xl text-zinc-400 block mb-3"></i>
+                        <h4 class="text-xs text-zinc-500 font-bold tracking-wider uppercase mb-1">Frontend Tech</h4>
+                        <p class="font-semibold text-sm text-zinc-200">HTML5, CSS3, JavaScript, Tailwind, Bootstrap</p>
+                    </div>
+                    <div class="bg-zinc-900/40 p-6 border border-zinc-900 rounded-sm">
+                        <i class="bi bi-database text-xl text-zinc-400 block mb-3"></i>
+                        <h4 class="text-xs text-zinc-500 font-bold tracking-wider uppercase mb-1">Backend Tech</h4>
+                        <p class="font-semibold text-sm text-zinc-200">PHP, Framework Laravel</p>
+                    </div>
+                    <div class="bg-zinc-900/40 p-6 border border-zinc-900 rounded-sm">
+                        <i class="bi bi-unity text-xl text-zinc-400 block mb-3"></i>
+                        <h4 class="text-xs text-zinc-500 font-bold tracking-wider uppercase mb-1">Game Tech</h4>
+                        <p class="font-semibold text-sm text-zinc-200">C# (C-Sharp), Unity Engine</p>
+                    </div>
+                    <div class="bg-zinc-900/40 p-6 border border-zinc-900 rounded-sm">
+                        <i class="bi bi-tools text-xl text-zinc-400 block mb-3"></i>
+                        <h4 class="text-xs text-zinc-500 font-bold tracking-wider uppercase mb-1">Database & Tools</h4>
+                        <p class="font-semibold text-sm text-zinc-200">SQL / MySQL, VS Code, XAMPP, Git & GitHub</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-8 md:border-l md:border-zinc-900 md:pl-16">
+                <h2 class="text-xs tracking-widest uppercase text-zinc-500 font-bold">05 // PENGALAMAN</h2>
+                <div class="space-y-8">
+                    <div>
+                        <h3 class="text-lg font-bold uppercase tracking-wide text-zinc-200">PENGEMBANGAN APLIKASI WEB</h3>
+                        <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                            Menerapkan arsitektur pemrograman MVC menggunakan framework Laravel, mengelola fungsi relasi tabel database, serta merancang antarmuka ekosistem transaksi kantin sekolah yang responsif.
+                        </p>
+                    </div>
+                    <div class="border-t border-zinc-900 pt-6">
+                        <h3 class="text-lg font-bold uppercase tracking-wide text-zinc-200">EKSPERIMEN GAME MECHANICS</h3>
+                        <p class="text-zinc-400 text-sm mt-2 leading-relaxed">
+                            Menyusun skrip logika C# di Unity Engine guna mengimplementasikan fungsionalitas pergerakan karakter tingkat lanjut seperti sistem merangkak melewati ventilasi peta dan sistem inventori peralatan senter.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 06: PROJECT PORTFOLIO -->
+    <section id="proyek" class="py-32 border-t border-zinc-900 bg-zinc-900/10">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="mb-20 max-w-xl reveal-element">
+                <h2 class="text-xs tracking-widest uppercase text-zinc-500 font-bold mb-4">06 // PROJECT PORTFOLIO</h2>
+                <p class="text-zinc-400 text-sm leading-relaxed">
+                    Bagian ini merangkum beberapa hasil karya digital terbaik yang telah saya rancang dan kembangkan sebagai implementasi langsung dari kompetensi rekayasa perangkat lunak.
+                </p>
+            </div>
+
+            <div class="space-y-32">
+                <!-- PROYEK 1: KANTINKU -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-element">
+                    <div class="lg:col-span-7 bg-zinc-900 p-3 border border-zinc-900 rounded group overflow-hidden">
+                        <img src="images/kantinku.jpg" alt="Mockup Aplikasi KantinKu" class="w-full object-cover img-monochrome rounded-sm" onerror="this.src='https://via.placeholder.com/800x450/09090b/ffffff?text=KantinKu+Web+App+Mockup'">
+                    </div>
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-xs font-bold tracking-[0.2em] text-zinc-500 uppercase block">PROJECT UTAMA</span>
+                        <h3 class="text-3xl font-black tracking-tight uppercase text-white">KANTINKU</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed text-justify">
+                            Platform manajemen transaksi kantin modern berbasis web. Membantu digitalisasi ekosistem jualan para pedagang sekolah serta mempermudah siswa mengecek ketersediaan menu makanan secara berkala secara *real-time*.
+                        </p>
+                        <div class="text-xs text-zinc-400 space-y-2 border-t border-zinc-900 pt-4">
+                            <div><strong class="text-zinc-300">Teknologi:</strong> PHP, Framework Laravel, MySQL, Bootstrap</div>
+                            <div class="pt-1">
+                                <strong class="text-zinc-300">GitHub Project:</strong> 
+                                <a href="https://github.com/Aliyyi-glitch/Kantinku" target="_blank" class="text-white underline hover:text-zinc-300 inline-flex items-center gap-1 ml-1">
+                                    github.com/Aliyyi-glitch/Kantinku <i class="bi bi-box-arrow-up-right text-[10px]"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROYEK 2: LDKO GAME -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-element">
+                    <div class="lg:col-span-7 lg:order-2 bg-zinc-900 p-3 border border-zinc-900 rounded group overflow-hidden">
+                        <img src="images/ldko.jpg" alt="Mockup Game LDKO" class="w-full object-cover img-monochrome rounded-sm" onerror="this.src='https://via.placeholder.com/800x450/09090b/ffffff?text=LDKO+Game+Development+Mockup'">
+                    </div>
+                    <div class="lg:col-span-5 lg:order-1 space-y-6">
+                        <span class="text-xs font-bold tracking-[0.2em] text-zinc-500 uppercase block">PROJECT KEDUA</span>
+                        <h3 class="text-3xl font-black tracking-tight uppercase text-white">LDKO: NOCTURNAL TEST</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed text-justify">
+                            Pengembangan game interaktif berbasis Unity Engine dengan pemfokusan utama pada perancangan *gameplay mechanics*, kecerdasan objek, mekanik merangkak di lorong sempit, dan optimasi fungsionalitas item penunjang.
+                        </p>
+                        <div class="text-xs text-zinc-400 space-y-2 border-t border-zinc-900 pt-4">
+                            <div><strong class="text-zinc-300">Teknologi:</strong> Unity Engine, Bahasa Pemrograman C# (C-Sharp)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECTION 07: KONTAK & TERIMA KASIH -->
+    <section id="kontak" class="relative py-40 border-t border-zinc-900 bg-black overflow-hidden select-none">
+        <!-- WARNA DIUBAH JADI ABU-ABU SEPERTI HERO (text-zinc-800) -->
+        <h1 class="absolute top-12 left-1/2 -translate-x-1/2 text-[15vw] font-black tracking-tighter text-zinc-800 uppercase leading-none z-0 whitespace-nowrap select-none">
+            CONTACT ME
+        </h1>
+
+        <div class="relative max-w-5xl mx-auto px-6 z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal-element">
+            <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6 text-sm bg-zinc-950/80 p-8 border border-zinc-900 rounded backdrop-blur-sm">
+                <div class="flex items-start gap-3">
+                    <i class="bi bi-github text-zinc-500 text-base mt-0.5"></i>
+                    <div>
+                        <h4 class="text-xs text-zinc-500 font-bold uppercase tracking-wider mb-0.5">GitHub</h4>
+                        <a href="https://github.com/FahmilDx" target="_blank" class="hover:underline text-zinc-200 font-medium">github.com/FahmilDx</a>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 border-t border-zinc-900 pt-4 lg:pt-4 sm:border-0 sm:pt-0 lg:border-t">
+                    <i class="bi bi-envelope text-zinc-500 text-base mt-0.5"></i>
+                    <div>
+                        <h4 class="text-xs text-zinc-500 font-bold uppercase tracking-wider mb-0.5">Email</h4>
+                        <a href="mailto:fachmieasia44@gmail.com" class="hover:underline text-zinc-200 font-medium">fachmieasia44@gmail.com</a>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 border-t border-zinc-900 pt-4">
+                    <i class="bi bi-telephone text-zinc-500 text-base mt-0.5"></i>
+                    <div>
+                        <h4 class="text-xs text-zinc-500 font-bold uppercase tracking-wider mb-0.5">WhatsApp</h4>
+                        <span class="text-zinc-200 font-medium">085156291859</span>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 border-t border-zinc-900 pt-4">
+                    <i class="bi bi-instagram text-zinc-500 text-base mt-0.5"></i>
+                    <div>
+                        <h4 class="text-xs text-zinc-500 font-bold uppercase tracking-wider mb-0.5">Instagram</h4>
+                        <a href="https://instagram.com/onlyfahmi__" target="_blank" class="hover:underline text-zinc-200 font-medium">@onlyfahmi__</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 lg:pl-8 space-y-6 text-center lg:text-left">
+                <h3 class="text-3xl font-black tracking-tight uppercase text-white">TERIMA KASIH</h3>
+                <p class="text-zinc-400 text-base leading-relaxed text-justify">
+                    "Terima kasih banyak atas waktu dan perhatian yang telah Anda luangkan untuk memeriksa seluruh isi dokumen portofolio perkenalan ini. Saya berkomitmen penuh untuk terus berkembang, belajar, dan memberikan kontribusi nyata di industri rekayasa perangkat lunak."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-10 bg-zinc-950 border-t border-zinc-900 text-center text-xs text-zinc-600 font-semibold tracking-wider uppercase">
+        <div class="max-w-7xl mx-auto px-6">
+            &copy; 2026 Fachmie Firmansyah. Dikembangkan Menggunakan Tailwind CSS.
+        </div>
+    </footer>
+
+    <!-- HUBUNGAN KE FILE JAVASCRIPT ANIMASI -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>
